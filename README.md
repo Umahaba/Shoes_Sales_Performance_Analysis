@@ -132,4 +132,19 @@ Conclusion
 This project provided practical experience in analysing sales data using Microsoft Excel and Power BI. It demonstrates how raw data can be transformed into structured analysis, visual reports, and business recommendations that support better decision-making.
 
 Author: Samuel Egbe Umahaba 
+
 Project: Shoe Sales Performance Analysis
+
+Dashboard Previews
+
+1. Excel Dashboard
+![Excel Dashboard](images/Excel_dashboard.png)
+
+2. Power BI Executive Summary
+![Power BI Executive Summary](images/Power%20BI_executive_summary.png)
+
+3. Power BI Brands and Products Overview
+![Power BI Brands and Products](images/Power%20BI_brands_products.png)
+
+4. Power BI Customer Behaviour
+![Power BI Customer Behaviour](images/Power%20BI_customer_behaviour.png)
